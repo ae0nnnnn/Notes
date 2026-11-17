@@ -59,7 +59,76 @@ They are the most common business structure in the UK because they are easy to s
 
 Sole Traders do not have to publish their financial accounts are not accountable to shareholders as they aren't any.
 
-However 
+However, sole trader businesses fail as debts become too high as they struggle to become established in the market.
+
+This is could be because: 
+
+1.   The amount of Market Research done isn't enough or isn't done to a good enough degree.
+   
+2.  Owners lack enough relevant experience and skills
+
+
+Unlimited Liability means that the owner and the business are the same legal entity and this means that any debts of the business are the debts of the owner as well.
+
+
+#### Benefits and Drawbacks 
+
+Benefits: 
+
+1. Easy to Establish 
+2. Low Costs 
+3. The owner gets all the the profits
+4. You are your own boss
+
+
+Drawbacks: 
+
+1. Unlimited Liability
+2. Limited experience and Skills 
+3. Limited Finance
+4. Long hours to establish the business 
+
+
+### Partnerships 
+
+This is where a business has usually between 2 to 20 partners who are all owners and the fore share profits between them.
+
+Each partner would bring their own unique skills, experience and their own source of finance in the form of capital they would invest into the business.
+
+The roles and responsibilities of each partner, as well as their split of the profits and their liabilities for any debts of the business are set out in the **Deed of Partnership**.
+
+Without a Deed of Partnership all partners are assumed in law to be "*jointly and severally liable*"
+
+Upon the death of a partner, the partnership agreement is to be dissolved .
+#### Benefits and Drawbacks 
+
+Benefits : 
+
+1. Additional Sources of Finance
+2. More skills and experience
+3. Ability to specialise 
+4. Shared decision making 
+
+
+Drawbacks 
+
+1. Unlimited liability
+2. Risk of Argument and disputes 
+3. Dissolved upon the death of a partner
+4. Shared Profits
+   
+
+
+### Limited Companies 
+
+A limited Company means that the structure of the firm changes from business to becoming a company.
+
+This a happens through the process of incorporation.
+
+The Owners of the firm need to register their name with Companies House in London.
+
+Once the become incorporated the 
+
 
 
 

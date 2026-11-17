@@ -1,3 +1,5 @@
+# Markets 
+
 A Market is any sort of arrangement where customers and producers (or buyers and sellers)  meet to exchange goods and services.
 
 Its does **not** have to be physical location; it can also be an online platform.
