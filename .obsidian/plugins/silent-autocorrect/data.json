@@ -11,6 +11,62 @@
   "freqDownloadPrompted": true,
   "correctionLog": [
     {
+      "id": "mwkts2x7uv4x",
+      "original": "unit",
+      "corrected": "Unit",
+      "confidence": 1,
+      "kind": "case",
+      "label": "CASE",
+      "canAdd": false,
+      "note": "Formulas At a Glance",
+      "time": 1794927987403
+    },
+    {
+      "id": "mwkto2zvwpy9",
+      "original": "UNit",
+      "corrected": "Unit",
+      "confidence": 1,
+      "kind": "case",
+      "label": "CASE",
+      "canAdd": false,
+      "note": "Formulas At a Glance",
+      "time": 1794927800875
+    },
+    {
+      "id": "mwktmvowjxgc",
+      "original": "Profitds",
+      "corrected": "Profits",
+      "confidence": 0.8918275249475172,
+      "kind": "spelling",
+      "label": "ENGLISH",
+      "canAdd": true,
+      "note": "Formulas At a Glance",
+      "time": 1794927744752,
+      "reverted": true
+    },
+    {
+      "id": "mwkt8kxvd11p",
+      "original": "contirbtuion",
+      "corrected": "contribution",
+      "confidence": 0.6551848497032118,
+      "kind": "spelling",
+      "label": "ENGLISH",
+      "canAdd": true,
+      "note": "Knowledge Organisers Activities",
+      "time": 1794927077636
+    },
+    {
+      "id": "mwkt8gckulrq",
+      "original": "totakl",
+      "corrected": "total",
+      "confidence": 0.8524603607367904,
+      "kind": "spelling",
+      "label": "ENGLISH",
+      "canAdd": true,
+      "note": "Knowledge Organisers Activities",
+      "time": 1794927071684
+    },
+    {
       "id": "mwjesb2szc2n",
       "original": "succesful",
       "corrected": "successful",
@@ -2197,62 +2253,6 @@
       "canAdd": false,
       "note": "1.5.2 - Moral Ethical, Social, Cultural & Environmental",
       "time": 1794560014704
-    },
-    {
-      "id": "mwdez65y6yng",
-      "original": "foramting",
-      "corrected": "formatting",
-      "confidence": 0.6472443064638915,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Exam Tech",
-      "time": 1794479860726
-    },
-    {
-      "id": "mwdez0zd8dmk",
-      "original": "Thefore",
-      "corrected": "The fore",
-      "confidence": 0.92,
-      "kind": "spacing",
-      "label": "SPACING",
-      "canAdd": false,
-      "note": "Exam Tech",
-      "time": 1794479854009,
-      "reverted": true
-    },
-    {
-      "id": "mwdeyxkolon0",
-      "original": "Becuase",
-      "corrected": "Because",
-      "confidence": 0.99,
-      "kind": "table",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Exam Tech",
-      "time": 1794479849592
-    },
-    {
-      "id": "mwdeytldt9x4",
-      "original": "ude",
-      "corrected": "due",
-      "confidence": 0.737013498181714,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Exam Tech",
-      "time": 1794479844433
-    },
-    {
-      "id": "mwdeyg18ka0h",
-      "original": "explin",
-      "corrected": "explain",
-      "confidence": 0.8666276748945461,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Exam Tech",
-      "time": 1794479826860
     }
   ],
   "autocorrectSensitivity": "proactive",

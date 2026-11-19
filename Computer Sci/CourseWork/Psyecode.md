@@ -255,7 +255,22 @@ endfunction
 
 
 ```
-module function
+module function APParrying(char, eChar, hitPos, npc)
+	identifer = players:GetService(eChar) or npc
+	if not identifer then return end
+	Result = "HitLanded"
+	if not AP_Table[identifer] then
+		Combat_Data.APFrames[identifer] = tick() + ChainWindow 
+	end 
+	
+	if ParryAnims[identifer] then
+		ParryAnims[identifer]:Stop()
+	end 
+	
+	
+	
+	
+endfunction 
 ```
 
 

@@ -42,3 +42,5 @@ C - Cost of Production - Are they costs getting higher? If they needed to produc
 
 
 
+// Note add total contribution to [Formulas At a Glance](</Business Studies/Formulas At a Glance.md>)
+
