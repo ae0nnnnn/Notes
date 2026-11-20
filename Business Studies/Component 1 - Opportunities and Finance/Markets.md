@@ -838,7 +838,7 @@ Strategy: Crucial for planning production capacity and setting sales forecasts
 
 ### Market Share
 
-Market Share is a measure of the percentage share that an individual business holds of the overall market  that they operating in.
+Market Share is a measure of the percentage share that an individual business or product holds of the overall market that they are operating in.
 
 The higher their market share, the more power and influence that they hold and the greater their ability to influence the market price .
 
@@ -861,8 +861,25 @@ Market Capitalization is the total value of a company's common shares at current
 
 
 $$
-Market Share = Sales of the business \times Total Market Sales  \
+\text{Market Capitalization} = \text{Current Share Price} \times \text{Total Shares}  \
 $$
 
+## Boston Matrix 
 
+The Boston matrix groups a business' product range based on two parameters, Market Share and Market Growth 
 
+[Market Share](<#Market Share>) refers to the percentage of the market that that products controls like this one.
+
+Market Growth refers to growth of the whole market that the product is in.
+
+These are grouped as 
+
+1. Stars - High Market Share, High Market Growth 
+2. Question Marks - Low Market Share, High Market Share 
+3. Cash Cow - High Market Share, Low Market Share,
+4. Dogs - Low Market Share, Low Market Share 
+   
+
+Cash Cows would normally do most of the heavy funding for the business' actives on the other groups in the matrix for example the stars - this is because as Cash Cows would normally have a high market share and low market growth there is less need for advertisements and promotion, this means that Cash Cows would have a really positive cash flow and high profits.  --> this is way some people might say that this is the most important part of the Boston Matrix 
+
+These profits are then invested into Stars and Question Marks to grow and maintain their market share.

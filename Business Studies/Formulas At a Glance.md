@@ -198,6 +198,9 @@ $$\text{Gross Profit Margin (\%)} = \frac{\text{Gross Profit}}{\text{Total Reven
 
 $$\text{Net Profit Margin (\%)} = \frac{\text{Net Profit}}{\text{Total Revenue}} \times 100$$
 
+
+Net profits margin measures the overall efficiency of the business.
+
 #### Capital Employed
 
 $$\text{Capital Employed} = \text{Non-Current Liabilities} + \text{Shareholder's Funds (Equity)}$$

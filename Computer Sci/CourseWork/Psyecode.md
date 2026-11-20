@@ -188,6 +188,8 @@ endprocedure
 ## Blocking Module
 
 ```
+// HyprParry Landed Function
+
 module function HyprParryLanded(char,echar,npc)
 	if char or not eChar then return end 
 	
@@ -219,6 +221,8 @@ endfunction
 
 
 ```
+// ParryLanded function
+
 module function ParryLanded(char, eChar, hitpos, npc)
 	identifer = GetPlrFromChar(eChar) or npc
 	result  = "HitLanded"
@@ -246,8 +250,6 @@ module function ParryLanded(char, eChar, hitpos, npc)
 	
 	PlayParryLandedAnim(Echar)
 	
-	
-	
 	Result = "Parried"
 	Return Result
 endfunction
@@ -255,8 +257,11 @@ endfunction
 
 
 ```
+// AP (Auto Parry) frames Landed
+
+
 module function APParrying(char, eChar, hitPos, npc)
-	identifer = players:GetService(eChar) or npc
+	identifer = players:GetPlayer(eChar) or npc
 	if not identifer then return end
 	Result = "HitLanded"
 	if not AP_Table[identifer] then
@@ -267,14 +272,37 @@ module function APParrying(char, eChar, hitPos, npc)
 		ParryAnims[identifer]:Stop()
 	end 
 	
+	attackerplr = players:GetPlayer(char)
+	FireVFX_Event("CombatEffects","Parry", hitPos, 3)
+	FireVFX_Event("CombatEffects","CamShake",plr, hitpos, 3)
 	
-	
+	Result = "Parried"
+	return Result
 	
 endfunction 
 ```
 
 
+```
+module procedure GuardBreak(char)
+	
+	
+endprocedure
+```
 
+
+```
+module procedure ActivateBlocking()
+	hum = char.Humanoid
+	plr = Players:GetPlayer(char)
+	Indentifer = plr or npc 
+	
+	
+	
+	
+	
+endprocedure 
+```
 
 
 

@@ -4,10 +4,13 @@
 
 Links  - [Demand](</Business Studies/Component 1 - Opportunities and Finance/Markets.md#Demand>), [Supply](</Business Studies/Component 1 - Opportunities and Finance/Markets.md#Supply>)
 
-1. Write out PASIFIC (Demand) and PINTSWC (Supply) mnemonics with one-line shift explanations.
+
 
 
 ### With Notes
+
+
+1. Write out PASIFIC (Demand) and PINTSWC (Supply) mnemonics with one-line shift explanations.
 
 PASIFIC: 
 

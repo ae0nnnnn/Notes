@@ -1,9 +1,26 @@
 # Exam Tech
 
-All this has been sourced from BizConsesh's Exam tech playlist **HOWEVER ITS AN AQA SERIES** as no ones does **Eduqas**
+A good chunk of this been sourced from BizConsesh's Exam tech playlist **HOWEVER ITS AN AQA SERIES** as no one does **Eduqas** → I would expressly say if an actual can Eduqas question/ method.
+
+##  General Advice 
+
+// This is Eduqas Confirmed as this was taken from my business lesson 
+
+When doing analysis on measures of financial performance try to list the formulas and explain what they do as this is a good way to get knowledge marks and some application marks.
+
+Also when evaluating/ making a judgement for measures of financial performance try not to say that all the ratios are significant as in Mr. Conway’s own words “It reduces the significance of the word significant” 
+
+Additionally, if you don't make an Overall Judgement you are going to lose marks so always have an ending paragraph with AJIM (Answer the question, Justify, It depends, Most Important Factor)
+
+When doing analysis on the change of something compared to something else try to include why they might have changed for example was the business able to get lower costs, or encomiums of scale - you just have to think of something and say why this might be the case.
+
+Try to get as much Contextual Analysis as you can when doing analysis with AO2/ application marks.
+
+When evaluating try to only use one "It depends" or "Compare" per point as if you use all of them into one point you would end up repeating yourself (double-dipping) which would not give you any marks. → btw example of these points are:  “Compare to last year's figures”, “Compare to Targets”, “Compare to Competitors”.
 
 
-## Misc
+
+
 
 
 

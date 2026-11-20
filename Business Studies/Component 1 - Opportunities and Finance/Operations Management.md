@@ -18,4 +18,4 @@ Risk Bearing - When a business purchases a range of products.
 
 Financial - Occurs when a large business can borrow money at a lower rate of interest  than a smaller business.
 
-### External E
+### External Economies of Scale 
