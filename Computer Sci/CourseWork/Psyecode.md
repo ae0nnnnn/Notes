@@ -307,3 +307,17 @@ endprocedure
 
 
 
+
+
+```pseusocode
+
+class SnackBot
+	private IN
+	
+	
+	
+	
+	
+endclass 
+
+```
