@@ -19,6 +19,8 @@ Try to get as much Contextual Analysis as you can when doing analysis with AO2/ 
 When evaluating try to only use one "It depends" or "Compare" per point as if you use all of them into one point you would end up repeating yourself (double-dipping) which would not give you any marks. → btw example of these points are:  “Compare to last year's figures”, “Compare to Targets”, “Compare to Competitors”.
 
 
+For AO2/ Application Marks and easy way to know if 
+
 
 
 

@@ -11,6 +11,63 @@
   "freqDownloadPrompted": true,
   "correctionLog": [
     {
+      "id": "mwukdctv85oc",
+      "original": "onwer",
+      "corrected": "owner",
+      "confidence": 0.9327473551949844,
+      "kind": "spelling",
+      "label": "ENGLISH",
+      "canAdd": true,
+      "note": "Business Strcutures",
+      "time": 1795516845619
+    },
+    {
+      "id": "mwukccynmntn",
+      "original": "liablity",
+      "corrected": "liability",
+      "confidence": 0.9271458269091261,
+      "kind": "spelling",
+      "label": "ENGLISH",
+      "canAdd": true,
+      "note": "Business Strcutures",
+      "time": 1795516799135
+    },
+    {
+      "id": "mwukba2g0e5v",
+      "original": "sperate",
+      "corrected": "separate",
+      "confidence": 0.5492994914236424,
+      "kind": "spelling",
+      "label": "ENGLISH",
+      "canAdd": true,
+      "note": "Business Strcutures",
+      "time": 1795516748728
+    },
+    {
+      "id": "mwuk7ywqsz3a",
+      "original": "NUmber",
+      "corrected": "Number",
+      "confidence": 1,
+      "kind": "case",
+      "label": "CASE",
+      "canAdd": false,
+      "note": "Knowledge Organisers Activities",
+      "time": 1795516594298,
+      "reverted": true
+    },
+    {
+      "id": "mwuk5ng8khzy",
+      "original": "INcome",
+      "corrected": "Income",
+      "confidence": 1,
+      "kind": "case",
+      "label": "CASE",
+      "canAdd": false,
+      "note": "Knowledge Organisers Activities",
+      "time": 1795516486136,
+      "reverted": true
+    },
+    {
       "id": "mworboqg1a88",
       "original": "imporant",
       "corrected": "important",
@@ -2196,62 +2253,6 @@
       "canAdd": true,
       "note": "Business Strcutures",
       "time": 1794569738934
-    },
-    {
-      "id": "mwewhgw56hia",
-      "original": "bhecuase",
-      "corrected": "because",
-      "confidence": 0.5638914698104498,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Business Strcutures",
-      "time": 1794569734085
-    },
-    {
-      "id": "mwewh7j09l8g",
-      "original": "privatly",
-      "corrected": "privately",
-      "confidence": 0.9149383104099956,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Business Strcutures",
-      "time": 1794569721948
-    },
-    {
-      "id": "mwewgiu41qft",
-      "original": "prvided",
-      "corrected": "provided",
-      "confidence": 0.8800589719094845,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Business Strcutures",
-      "time": 1794569689949,
-      "reverted": true
-    },
-    {
-      "id": "mwewgdasjazr",
-      "original": "servies",
-      "corrected": "services",
-      "confidence": 0.8691649349544814,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Business Strcutures",
-      "time": 1794569682773
-    },
-    {
-      "id": "mwewegfn6mty",
-      "original": "and",
-      "corrected": "And",
-      "confidence": 1,
-      "kind": "case",
-      "label": "CASE",
-      "canAdd": false,
-      "note": "Business Strcutures",
-      "time": 1794569593523
     }
   ],
   "autocorrectSensitivity": "proactive",

@@ -127,7 +127,16 @@ This a happens through the process of incorporation.
 
 The Owners of the firm need to register their name with Companies House in London.
 
-Once the become incorporated the 
+Once the become incorporated the owners' personal assets are protected as the company and the owner become **separate legal entities**. 
+
+The debts of the company are no longer the debts of the owner, and they are protected by limited liability.
+
+The owner can now only lose up to the amount of money that they have invested into the company.
+
+
+#### Types of Limited Companies 
+
+
 
 
 

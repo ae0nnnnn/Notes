@@ -45,5 +45,25 @@ C - Cost of Production - Are they costs getting higher? If they needed to produc
 
 
 
-// Note add total contribution to [Formulas At a Glance](</Business Studies/Formulas At a Glance.md>)
+## Without Notes
+
+1. Write out PASIFIC (Demand) and PINTSWC (Supply) mnemonics with one-line shift explanations.
+
+
+P - Population
+A - Advertisements
+S - Substitutes (price of)
+I - Interest Rates
+F - Fashion and Taste
+I - Income 
+C - Complements (price of)
+
+
+P - Productivity
+I -  Indirect Taxes
+N - Number of Firms
+T - Technology
+S - Subsides 
+W - Weather 
+C - Cost Of Production
 
