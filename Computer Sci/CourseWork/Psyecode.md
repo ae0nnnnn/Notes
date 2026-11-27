@@ -285,8 +285,16 @@ endfunction
 
 ```
 module procedure GuardBreak(char)
+	FireVFX_Event("Guardbreak", hitpos, 3)
+	CombatModule.StopAnims(char.Humanoid)
+	LoadAnimation(WeaponsAnimFolder[GetAttribute(char, "CurrentWeapon")].BlockBreak):Play()
 	
+	SoundsModule.PlaySound("GB")
 	
+	SetAttribute(char, "Blocking", 0)
+	SetAttribute(char, "IsBlocking", false)
+	IntentModule.SetIntent(char, nil, "None")
+	StunModule.Stun(char.Humanoid,1.35,0,0,true,nil,"GB")
 endprocedure
 ```
 
@@ -297,27 +305,39 @@ module procedure ActivateBlocking()
 	plr = Players:GetPlayer(char)
 	Indentifer = plr or npc 
 	
+	SoundsModule.PlaySound("BlockStart")
 	
+	BlockingAnims[Indentifer] = LoadAnimation(WeaponsAnimFolder[GetAttribute(char,"CurrentWeapon")].BlockStart)
+	:Play()
 	
+	SetAttribute(char, "IsBlocking",true)
+	IntentModule.SetIntent(char, npc, "Block")
 	
-	
+	if plr then
+		FireMovementEvent(plr, "ForceAction", "StopSprint")
+	else
+		Helpful.ApplyGlobalMult(char, "Block")
+	end
 endprocedure 
 ```
 
 
 
 
-
-
-```pseusocode
-
-class SnackBot
-	private IN
-	
-	
-	
-	
-	
-endclass 
-
 ```
+module procedure DeactivateBlocking(char,npc)
+	plr = Players:GetPlayer(char)
+	Indentifer = plr or npc
+	SoundsModule.PlaySound("BlockStop")
+	BlockingAnims[Indentifer]:Stop()
+	SetAttribute(char, "IsBlocking",false)
+	SetAttribute(char, "LastStopTime", tick())
+	
+	
+	
+	
+	
+end
+```
+
+
