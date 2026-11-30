@@ -153,6 +153,14 @@ Company
 Carry
 Claude
 Closely
+Cars
+Car
+Chess
+Computing
+Consumption
+Cadmium
+Cd
+Censorship
 Protocols
 Packet
 POP
@@ -242,6 +250,7 @@ Partnerships
 Partnership
 Profits
 Profiling
+Predicting
 standards
 stack
 sizes
@@ -515,6 +524,10 @@ similarly
 subset
 scenarios
 smart
+safe
+semiconductors
+shipped
+salvage
 protocols
 packet
 peer
@@ -730,6 +743,9 @@ predictions
 privacy
 programmed
 perform
+promise
+puts
+phones
 TCP
 The
 Threats
@@ -796,6 +812,7 @@ Trading
 Targeting
 Take
 Traders
+Trained
 IP
 Internet
 IMAP
@@ -958,6 +975,10 @@ Skills
 Sources
 Support
 Snippet
+Self
+Suggesting
+Simply
+Smart
 infrastructure
 internet
 interconnected
@@ -1103,6 +1124,9 @@ involvement
 intelligence
 implement
 inform
+instructions
+involved
+issue
 layering
 low
 local
@@ -1351,6 +1375,9 @@ taking
 transactions
 tolerance
 thrown
+trades
+three
+toxic
 World
 Wide
 Web
@@ -1450,6 +1477,10 @@ Drawbacks
 Deed
 Dissolved
 Designed
+Driving
+Designing
+Dumb
+Disposal
 How
 Hardware
 Hub
@@ -1641,6 +1672,9 @@ disputes
 daily
 denied
 describes
+desktop
+disposal
+dangerous
 names
 networks
 network
@@ -1688,6 +1722,7 @@ necessarily
 normal
 nearly
 notice
+nine
 resolve
 routers
 runs
@@ -1889,6 +1924,8 @@ robotic
 replaced
 robotics
 robot
+repeats
+resistors
 addresses
 attacks
 area
@@ -2065,6 +2102,9 @@ analysing
 achieved
 around
 association
+assembly
+adapt
+amounts
 LANs
 LAN
 Link
@@ -2386,6 +2426,12 @@ critics
 category
 contact
 capabilities
+considers
+carries
+consoles
+cloud
+chip
+chemicals
 vs
 via
 viruses
@@ -2493,6 +2539,8 @@ Merit
 Moral
 Manager
 Machine
+Manufacturer
+Manufacturing
 hubs
 hub
 how
@@ -2575,6 +2623,7 @@ hours
 had
 hotel
 him
+huge
 Key
 Keystrokes
 Keep
@@ -2634,6 +2683,7 @@ Regulations
 Response
 Research
 Robotics
+Robot
 Essential
 Exploiting
 Email
@@ -2705,6 +2755,7 @@ Easy
 Establish
 Environmental
 Easily
+Etc
 on
 overhead
 over
@@ -2790,6 +2841,7 @@ obviously
 overload
 operated
 owner
+outputs
 UDP
 Users
 User
@@ -2923,6 +2975,11 @@ funding
 fore
 factory
 feeding
+favour
+fact
+finite
+fossil
+fuels
 between
 broadcasts
 be
@@ -3032,6 +3089,7 @@ billions
 boss
 bring
 buyer
+blame
 geographical
 granting
 greater
@@ -3380,6 +3438,8 @@ entities
 employees
 evolve
 emerging
+energy
+expose
 web
 with
 way
@@ -3465,6 +3525,8 @@ willing
 whatever
 wage
 weren
+worse
+weight
 Journey
 JavaScript
 Judgement
@@ -3554,6 +3616,9 @@ Automated
 AI
 Artificial
 Applied
+Areas
+Accountability
+Algorithmic
 FTP
 Flooding
 Firewalls
@@ -3649,6 +3714,7 @@ unethical
 unethically
 upsize
 unexpectedly
+usage
 know
 known
 key
@@ -3706,6 +3772,9 @@ Bread
 Boston
 Benefits
 Blocking
+Basically
+Bias
+Bot
 journey
 just
 jobs
@@ -3749,12 +3818,14 @@ Ombudsman
 Ombudsmen
 Objective
 Owners
+Old
 you
 your
 year
 yet
 yourself
 young
+years
 You
 Your
 Yes
