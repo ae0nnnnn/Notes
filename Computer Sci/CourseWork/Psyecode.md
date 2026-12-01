@@ -282,8 +282,43 @@ module function APParrying(char, eChar, hitPos, npc)
 endfunction 
 ```
 
+```
+// DodgeLanded Function
+
+module function DodgeLanded(char, eChar)
+	if not char or not eChar then return "Missed" end 
+	
+	CurrentWeapon = GetAttribute(eChar,"CurrentWeapon")
+	dir = GetAttribute(echar,"CurrentMoveKey")
+	if dir == "None" or dir == nil then
+		SpotDodgeLand()
+	else
+		plr = Players:GetPlayer(eChar)
+		FireMovementEvent(plr, "DodgeLanded")
+	end
+enfunction
+```
 
 ```
+module function DodgeLanded(char, eChar)
+	if not char or not eChar then return "Missed" end 
+	
+	CurrentWeapon = GetAttribute(eChar,"CurrentWeapon")
+	dir = GetAttribute(echar,"CurrentMoveKey")
+	if dir == "None" or dir == nil then
+		SpotDodgeLand()
+	else
+		plr = Players:GetPlayer(eChar)
+		FireMovementEvent(plr, "DodgeLanded")
+	end
+enfunction
+```
+
+
+```
+// Stance Break/ Block Break function
+
+
 module procedure GuardBreak(char)
 	FireVFX_Event("Guardbreak", hitpos, 3)
 	CombatModule.StopAnims(char.Humanoid)
@@ -300,6 +335,8 @@ endprocedure
 
 
 ```
+// Block Start
+
 module procedure ActivateBlocking()
 	hum = char.Humanoid
 	plr = Players:GetPlayer(char)
@@ -322,9 +359,9 @@ endprocedure
 ```
 
 
-
-
 ```
+// BLock Kill
+
 module procedure DeactivateBlocking(char,npc)
 	plr = Players:GetPlayer(char)
 	Indentifer = plr or npc
@@ -332,12 +369,13 @@ module procedure DeactivateBlocking(char,npc)
 	BlockingAnims[Indentifer]:Stop()
 	SetAttribute(char, "IsBlocking",false)
 	SetAttribute(char, "LastStopTime", tick())
+	IntentModule.SetIntent(char, npc, "None")
 	
-	
-	
-	
-	
-end
+	if not plr then
+		Helpful.RemoveGlobalMult(char, "Block")
+	end
+	RestMobility(char)
+endprocedure
 ```
 
 
