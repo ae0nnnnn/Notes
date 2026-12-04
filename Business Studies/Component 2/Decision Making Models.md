@@ -1,4 +1,4 @@
-
+# Decision-Making Models
 
 
 ## Critical Path Analysis 
@@ -43,6 +43,8 @@ The length of the line  doesn't matter at all so just ignore it.
 They often have a letter assigned to it to keep track of it.
 
 for example 
+
+helo
 
 ![](</Business Studies/Images/Pasted image 20260707200924.png>)
 
@@ -140,7 +142,7 @@ $$
 this  if the number is negative that means we add its Abs to the project time  if it positive its just the remaining float time
 
 
-in this case it would be  5 -6 = -1  that means that because of A being delayed the whole project would be delayed
+In this case it would be 5-6 = -1 that means that because of A being delayed  by 6 the whole project would be delayed by 1
 
 
 ### Usefulness of Float Time 
@@ -165,19 +167,7 @@ Managers need to prioritize the completion of these activities and to ensure tha
 
 ### The Critical Path 
 
-In our example, identify which activities have the same EST and LFT values and are therefore critcal.
-
-
-
- 
-
-
-
-
-
-
-
-
+The Critical Path is the chain of events that all have a float time of zero (Critical Activities), it would always start from the starting node and end at the ending node.
 
 
 
@@ -185,11 +175,37 @@ In our example, identify which activities have the same EST and LFT values and a
 
 Cost Benefit Analysis in not an exact process - it is more art than judgement.
 
-**This provides students with an easy way to score marks for Evaluation -   you need to judge the effectiveness of the CBA  process !!!**
+The Formula : [Social Benefit](<#Social Benefit>) - [Social Costs ](<#Social Costs>)
 
-Cost benefit analysis (CBA) is a method for measuring in financial terms, the costs and benefits of an investment.
+
+**This provides students with an easy way to score marks for Evaluation - you need to judge the effectiveness of the CBA process !!!**
+
+Such as the difficulty of value public costs and benefits.
+
+Cost benefit analysis (CBA) is a method for measuring in financial terms, the costs and benefits of an investment, but includes a consideration of the external costs and benefits to society as well as the costs and benefits of the business.
+
+Each option can be ranked in order and in order for cost to viable the benefits should be greater the costs.
 
 It includes a consideration of the **external costs and benefits** to society as well as the costs and benefits to just the business.
+
+Benefits of CBA and Costs of CBA (See what I did there?)
+
+It tries to place a value upon the impact of a decision upon society and the community 
+
+It can be used to rank projects according to costs.
+
+It considers the negative and positive externalities for a choice.
+
+
+It is impossible to accurately judge the value the intangibles ( like the smell and view of the countryside)
+
+Valuations are subject to bias and value judgements 
+
+It might not impact on all stakeholders 
+
+Wrong choices will be made if the valuations are inaccurate.
+
+
 
 CBA considers the following 
 - Economic - Growth, Costs, Revenue
@@ -197,11 +213,76 @@ CBA considers the following
 - Environment- Land Use, Resource Consumption, Waste Management
 
 
-Increased Tourism
-Increased Outreach to more park users  
-Short Term Jobs
+For example, Governments are a key user of cost benefit analysis techniques.
 
-They Gain Revenue 
+This enables them to assess the positives and negatives of a public project decision in financial terms and rank the projects in order.
+
+Such projects could also include a choice to build a new motorway running greenbelt land or build a new hospital or invest in local health care units.
+
+
+Costs and Benefits are divided into two
+
+
+### Private Costs
+
+These are the costs that the business that is dosing to project need to accept. 
+
+These could include training and recruitment costs, purchase of materials, equipment, marketing costs etc.
+
+### Private Benefits 
+
+These are benefits that the business gains from a result of making the investment.
+
+These benefits will include things such as increased productivity, increased sales, brand values and increased profits.
+
+### Public Costs
+
+These are costs external the business that is making the investment.
+
+These are also known as **External Costs** 
+
+For example when a building company builds houses it would have an environmental impact and also increased traffic and noise.
+
+A farm extracting watered from a river to water their crops leaved less water further downstream for fishing.
+
+Etc. 
+
+### Public Benefits 
+
+These are benefits external to the business that result from making the investments 
+
+A really obvious example from large scale growth of a business is that it would create jobs for the populace.
+
+Other public benefits include increased tax paid to the government (as more people would have jobs) additionally if there was crime because of high unemployment this might also decrease.
+
+An easy way to rethink of both Public Costs and Public Benefits are what are the ripple effects of the business' actions 
+
+
+### Social Benefit
+
+Private Benefit + Public Benefits 
+
+
+### Social costs
+Private Costs + Public Costs 
 
 
 
+
+## Decision Trees 
+
+This is a mathematical style to making choices. A diagram reprints the probable outcomes for a range of actions and their financial outcomes.
+
+This what part of a diagram would look like 
+
+![](</Business Studies/Images/Pasted image 20261203104722.png>)
+
+
+This would be a full diagram
+
+
+
+![](</Business Studies/Images/Pasted image 20261203104825.png>)
+
+
+Expected Value (of an option) = (Probablity o)
