@@ -44,6 +44,13 @@ External Influences are
 2. Political Factors 
 3. Economic Factors 
 4. Social Factors
+
+
+They are also Benefits such as
+
+- A more relaxed and informed style of staff management 
+- Good communication between owner and employees 
+- Simple and informal employee selection 
 ## Working Practices 
 
 ### Smaller Firms 
@@ -61,7 +68,15 @@ Benefits Include:
 1. A more relaxed and informal style of staff management.
 2. Good communication between owner and employees 
 3. Simple and Informal employee selection procedures 
-4. Greater flexibility 
+4. Greater flexibility with regard to training and pay.
+5. Better understanding of individual employee needs 
+   
+Problems for SMEs
+
+1. Lack of specialist HR knowledge and advice 
+2. Increased potential for industrial disputes 
+3. Failure to properly comply with regulations regarding pay e.g. national minimum wage and living wage
+4. Ignorance of new legislation requirements such as t
 
 ## Motivational Theory 
 

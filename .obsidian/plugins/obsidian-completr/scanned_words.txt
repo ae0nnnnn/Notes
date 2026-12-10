@@ -910,6 +910,7 @@ promotes
 practises
 partnerships
 protectionist
+properly
 TCP
 The
 Threats
@@ -1073,6 +1074,8 @@ Introduction
 Importance
 Influences
 Improvements
+Informal
+Ignorance
 Structure
 System
 Switching
@@ -1202,6 +1205,7 @@ Science
 Smaller
 Shipping
 Special
+SMEs
 infrastructure
 internet
 interconnected
@@ -1377,6 +1381,8 @@ irrelevant
 idling
 internationally
 improved
+informal
+industrial
 layering
 low
 local
@@ -1499,6 +1505,7 @@ lowest
 led
 loading
 liberalization
+living
 the
 to
 that
@@ -2325,6 +2332,9 @@ redundancies
 rushed
 relocate
 reject
+relaxed
+regarding
+requirements
 addresses
 attacks
 area
@@ -2934,6 +2944,7 @@ chains
 cope
 calculation
 calculates
+comply
 vs
 via
 viruses
@@ -3597,6 +3608,7 @@ feeling
 formal
 freedom
 funds
+flexibility
 between
 broadcasts
 be
@@ -4146,6 +4158,7 @@ expands
 expense
 enabled
 engines
+entrepreneur
 web
 with
 way
@@ -4682,6 +4695,7 @@ Generalized
 GetName
 Greek
 Globalization
+Good
 Viruses
 Visited
 Vishing
