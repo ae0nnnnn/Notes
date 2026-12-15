@@ -304,13 +304,13 @@ $$\text{Payback Period} = \text{Years before full recovery} + \left( \frac{\text
 
 #### Average Rate of Return (ARR)
 
-$$\text{ARR (\%)} = \left( \frac{\text{Average Annual Profit}}{\text{Initial Capital Outlay}} \right) \times 100$$
+$$\text{ARR (\%)} = \left( \frac{\text{Average Annual Profit}}{\text{Initial Capital Cost}} \right) \times 100$$
 
-_(Where_ $\text{Average Annual Profit} = \frac{\text{Total Net Cash Flow} - \text{Initial Outlay}}{\text{Number of Years}}$_)_
+_(Where_ $\text{Average Annual Profit} = \frac{\text{Total Net Cash Flow} - \text{Initial Cost}}{\text{Number of Years}}$_)_
 
 #### Net Present Value (NPV)
 
-$$\text{NPV} = \sum \left( \text{Net Cash Flow} \times \text{Discount Factor} \right) - \text{Initial Capital Outlay}$$
+$$\text{NPV} = \sum \left( \text{Net Cash Flow} \times \text{Discount Factor} \right) - \text{Initial Capital Cost}$$
 
 > **Investment Appraisal Exam Notes:**
 > 
