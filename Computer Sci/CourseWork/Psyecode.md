@@ -191,7 +191,9 @@ endprocedure
 // HyprParry Landed Function
 
 module function HyprParryLanded(char,echar,npc)
+	identifer = GetPlrFromChar(eChar) or npc
 	if char or not eChar then return end 
+	Result  = "hitLanded"
 	
 	EHRP, HRP = GetHummanoidRootParts(Echar, char)
 	
@@ -205,16 +207,26 @@ module function HyprParryLanded(char,echar,npc)
 	FireVFX_Event("CombatEffects","HyprParry", char, eChar)
 	
 	Tag = newInstance("ObjectValue")
-	Tag. Name = Target
-	Tage. Value = char
+	Tag.Parent = Echar
+	Tag.Name = "RevengeTarget"
+	Tage.Value = char
 	
 	TurnOffAutoRotate(Echar.Humanoid, char.Humanoid)
 	AnchorParts(HRP,EHRP)
 	
 	SetAttributes("Stunned", "Iframes",true, char,eChar)
 	
+	DisOffset = CFrame.new(0,0,-3.5)
+	Rot = CFrame.Angles(0, math.rad(180),0)
+	
+	HRP.CFrame = EHRP.CFrame * DistOffset * Rot
+	
 	PlayRecoverAnim(Echar)
 	PlayStaggerAnim(char)
+	SoundsModule.PlaySound("Hypr")
+	
+	Result = "Hypr"
+	return Result
 endfunction
 ```
 
@@ -224,6 +236,7 @@ endfunction
 // ParryLanded function
 
 module function ParryLanded(char, eChar, hitpos, npc)
+	AP_WINDOW = 0.3
 	identifer = GetPlrFromChar(eChar) or npc
 	result  = "HitLanded"
 	SucessfulParry[identifer] = true 
@@ -250,6 +263,7 @@ module function ParryLanded(char, eChar, hitpos, npc)
 	
 	PlayParryLandedAnim(Echar)
 	
+	
 	Result = "Parried"
 	Return Result
 endfunction
@@ -261,6 +275,7 @@ endfunction
 
 
 module function APParrying(char, eChar, hitPos, npc)
+	ChainWindow = 0.18
 	identifer = players:GetPlayer(eChar) or npc
 	if not identifer then return end
 	Result = "HitLanded"
@@ -287,8 +302,6 @@ endfunction
 
 module function DodgeLanded(char, eChar)
 	if not char or not eChar then return "Missed" end 
-	
-	CurrentWeapon = GetAttribute(eChar,"CurrentWeapon")
 	dir = GetAttribute(echar,"CurrentMoveKey")
 	if dir == "None" or dir == nil then
 		SpotDodgeLand()
@@ -311,6 +324,8 @@ module function DodgeLanded(char, eChar)
 		plr = Players:GetPlayer(eChar)
 		FireMovementEvent(plr, "DodgeLanded")
 	end
+	
+	PassiveManager.DodgeLanded(eChar,char)
 enfunction
 ```
 

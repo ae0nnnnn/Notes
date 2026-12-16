@@ -76,7 +76,7 @@ Problems for SMEs
 1. Lack of specialist HR knowledge and advice 
 2. Increased potential for industrial disputes 
 3. Failure to properly comply with regulations regarding pay e.g. national minimum wage and living wage
-4. Ignorance of new legislation requirements such as t
+4. Ignorance of new legislation requirements such as the re
 
 ## Motivational Theory 
 
