@@ -394,3 +394,95 @@ endprocedure
 ```
 
 
+## Parry Module 
+
+```
+// Clean up function
+module procedure CleanupForPlayer(identifier)
+	ParryCD.Hypr[identifier] = nil
+	ParryCD.Reg[identifier] = nil
+endprocedure
+```
+
+```
+// Clear Parry State
+module Procedure ClearParryState(char,npc)
+	identifier = Players:GetPlayerFromCharacter(char) or npc
+	if ParryAnims[identifier] then ParryAnims[identifier]:Stop() end 
+	SetAttribute(char,"Parrying", false)
+	SetAttribute(char,"Stunned", false)
+	SetAttribute(char,"Stunned", false)
+	
+	ParryCD.Reg[identifier] = nil
+	ParryCD.Hypr[identifier] = nil
+end
+```
+
+```
+// Parry Start
+
+module procedure ParryAttempt(char,npc)
+	Identifer = players:GetPlayer(char) or npc
+	hum = char.Humanoid 
+	currentWeap = GetAttribute(char,"CurrentWeapon")
+	WeaponModel = FindFirstChild(char,currentWeap)
+	BlinkColour = Color3.new(0.980392, 0.572549, 0.003922),
+	
+	regLock = 1.2
+	hyprLock = 1.325
+	
+	if ParryCD.Reg[Identifer] and tick() - ParryCD.Reg[Identifer] < regLock then return end 
+	if GetAttribute(char,"Parrying") or GetAttribute(char,"HyprParry") then return end 
+	
+	  if HelpfullModule.CheckForAttributes(char, true, true, false, true, true, true, true) then return end
+	  
+	  SetAttribute(char,"Parrying", true)
+	  SetAttribute(char,"Stunned", true)
+	  
+	  hum.JumpHeight = 0
+	  
+	  ParryAnims[Identifer] = hum:LoadAnimation(WeaponsAnimFolder[currentWeap].Blocking.TryParry):Play()
+	  
+	  IntentService.SetIntent(char, npc, "Parry")
+	  
+	  
+	  
+	  if not ParryCD.Hypr[Identifer] or tick() - ParryCD.Hypr[Identifer] > hyprLock then
+		   SetAttribute(char,"HyprParry", true)
+		   VFXEvent("HighlightBlink", WeDaponModel, 0.1, 0,1, BlinkColour)  
+	end 
+	
+	Marker = ParryAnims[Identifer]:ConnectMarker()
+	
+	if marker = "HyprParryOver" then
+		SetAttribute(char,"HyprParry", false)
+		ParryCD.Hypr[Identifer] = tick()
+	end
+	
+	if marker = "ParryOver" then
+		SetAttribute(char,"Parrying", false)
+		ParryCD.Reg[Identifer] = tick()
+	end
+	
+	ParryAnims[Identifer].Ended:Connect(function()
+		IntentService.SetIntent(char, npc, "None")
+		
+		// Kill early in success
+		
+		if HyprSucess[Identifer] then 
+			ClearParryState(char,npc)
+		end
+		
+		if Success[Identifer] then
+			ClearParryState(char,npc)
+		end 
+		
+		// if noone of the above fired it means that they have to wait for stun
+		 ClearParryState(char,npc)
+		
+	end)
+	
+endprocedure 
+```
+
+

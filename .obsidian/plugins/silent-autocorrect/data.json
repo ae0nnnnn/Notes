@@ -11,6 +11,17 @@
   "freqDownloadPrompted": true,
   "correctionLog": [
     {
+      "id": "mxq6dooxv2oi",
+      "original": "MOdule",
+      "corrected": "Module",
+      "confidence": 1,
+      "kind": "case",
+      "label": "CASE",
+      "canAdd": false,
+      "note": "Psyecode",
+      "time": 1797428264001
+    },
+    {
       "id": "mxm6m66apwcl",
       "original": "DONT",
       "corrected": "DON'T",
@@ -2198,17 +2209,6 @@
       "canAdd": true,
       "note": "Decision Making Models",
       "time": 1796293351364
-    },
-    {
-      "id": "mx7eohg7g7xj",
-      "original": "beenfits",
-      "corrected": "benefits",
-      "confidence": 0.99,
-      "kind": "spelling",
-      "label": "ENGLISH",
-      "canAdd": true,
-      "note": "Decision Making Models",
-      "time": 1796293347415
     }
   ],
   "autocorrectSensitivity": "proactive",
