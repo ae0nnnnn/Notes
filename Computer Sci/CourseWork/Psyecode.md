@@ -486,3 +486,11 @@ endprocedure
 ```
 
 
+## Dodge Module 
+
+```
+module procedure Dodge(MovementObj, IsBoost)
+
+
+ens
+```
