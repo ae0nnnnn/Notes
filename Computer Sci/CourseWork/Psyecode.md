@@ -490,7 +490,87 @@ endprocedure
 
 ```
 module procedure Dodge(MovementObj, IsBoost)
-
-
+	if not MovementObj or not MovementObj.char then
+        return
+    end
+    
+    char = MovementObj.char
+    HRP = FindFirstChild(char, "HumanoidRootPart")
+    hum = FindFirstChild(char, "Humanoid")
+    IsServer = RunService:IsServer()
+    
+    if not HRP or not hum then return end 
+    
+    if DodgeCoolDowns[MovementObj] and tick() - DodgeCoolDowns[MovementObj] < MovementData.Data.DodgeCoolDown then return end 
+    
+    if Helpful.CheckForAttributes(char, true, true, true, true, false, true, true, false) then 
+	    return 
+    end
+    
+    dashdir, HeldDir = Get3DMovement(MovementObj)
+    isAir = MovementObj.States.IsInAir
+    AirDir =  ResolveWASDToAir(char,HeldDir) // Returns Vector3
+    
+    
+    if dashdir == vector3.zero and airdir == vector3.zero and isAir then
+	    return
+	end 
+	
+	FlowManager.OnDodgeStart(MovementObj)
+	MovementObj.IsActing.Dodging = true
+	SetIntent(char, "Dodge")
+	
+	//HeldDir resolves to "W", "A", "S", "D"
+	
+	GetDodgeAnim(char,HeldDir)
+	
+	att = FindFirstChild("DodgeAtt","DodgeAtt")
+	
+	if not att then
+		att = Instance.new("Attachment")
+		att.Parent = HRP
+		att.Name = "DodgeAtt"
+	end
+	
+	lv = Instance.new("LinearVelocity", HRP)
+	lv.Name = "DashForce"
+	lv.Attachment0 = att
+	lv.MaxForce = math.huge
+	
+	walkspeed = SpeedMods.GetMovementSpeed(char,"walkSpeed", "Walk")
+	
+	
+	if not IsServer then 
+		MovementObj:ServerResquest("Dodge")
+	end
+	
+	GravCounter = vector3.zero
+	launchdir = vector3.zero
+	
+	if dashdir.Magnitude > 0 then
+		dashdir = dash.Unit 
+	end
+	
+	lv.VectorVelocity = launchDir * peak * GravCounter
+	
+	StartT = tick()
+	conn = Runservice.Heartbeat:Connect(function(dt)
+		if not lv or not lv.Parent then  
+			if conn then conn:Disconnect() end
+			// there is no point continuing if the lv and HRP are nil
+			return
+		end 
+		
+		local t = tick() - StartT
+		
+	end)
+	
+	
+    
+	
+    
+    
+    
+    
 ens
 ```
