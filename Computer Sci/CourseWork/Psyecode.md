@@ -522,7 +522,7 @@ module procedure Dodge(MovementObj, IsBoost)
 	
 	//HeldDir resolves to "W", "A", "S", "D"
 	
-	GetDodgeAnim(char,HeldDir)
+	PlayDodgeAnim(char,HeldDir)
 	
 	att = FindFirstChild("DodgeAtt","DodgeAtt")
 	
@@ -538,6 +538,7 @@ module procedure Dodge(MovementObj, IsBoost)
 	lv.MaxForce = math.huge
 	
 	walkspeed = SpeedMods.GetMovementSpeed(char,"walkSpeed", "Walk")
+	totalDur = 0.45
 	
 	
 	if not IsServer then 
@@ -561,16 +562,70 @@ module procedure Dodge(MovementObj, IsBoost)
 			return
 		end 
 		
-		local t = tick() - StartT
+		t = tick() - StartT
 		
-	end)
+		if t >= totalDur then
+			if conn then conn:Disconnect() end 
+			return 
+		end
+		
+		MovementObj.InfoTable.Dodge._CurveConn = conn
+		
+		
+		if not isServer then
+			MovementObj:BarTween({Action = "Dodge"})
+		end
+		
+		
+		procedure stop (reason)
+			if not MovementObj.IsActing.Dodging and not lv then return end 
+			
+			conn = MovementObj.InfoTable.Dodge._CurveConn
+			
+			if conn then
+				conn:Disconnect()
+				 MovementObj.InfoTable.Dodge._CurveConn = nil
+			end
+			
+			StopDodgeAnim(char)
+			
+			lv:Destroy()
+			
+			
+		endprocedure
+		
+		MovementObj.IsActing.Dodging = false
+		
+		FlowManager.OnDodgeEnd(MovementObj)
+		
+		if not isServer then
+			MovementObj:BarTweenStop({Action = "Dodge"})
+		end
+		
+		DodgeCoolDowns[MovementObj] = tick()
+		
+	endprocedure
 	
-	
+	MovementObj.InfoTable.Dodge.Stop = Stop
     
 	
+    delayTask(totalDur, stop)
     
-    
-    
-    
-ens
+end
+```
+
+
+```
+module procedure DodgeCancel(MovementObj)
+	if not MovementObj or not MovementObj.IsActing.Dodging then return end
+	
+	isServer = RunService:isServer()
+	cooldownT = tick()
+	
+	if CancelCoolDown[MovementObj] and (cooldownTime -CancelCoolDown[MovementObj] < 0.12) then return end
+	
+	char = MovementObj.char
+	hum = FindFirstChild(char, "Humanoid")
+	
+endprocedure 
 ```
