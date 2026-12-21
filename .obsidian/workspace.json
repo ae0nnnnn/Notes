@@ -83,8 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300.9765625,
-    "collapsed": true
+    "width": 300.9765625
   },
   "right": {
     "id": "a842b95b70710439",
@@ -205,9 +204,14 @@
   },
   "active": "e09102d80ade3f33",
   "lastOpenFiles": [
+    "Computer Sci/Unit 1/1.1.3 - Processor Types.md",
+    "Computer Sci/Unit 1/1.3.3 - Networks.md",
+    "Computer Sci/Unit 1/1.2.4 - Types of Programming Languages.md",
+    "Maths/Reveison for monday.xopp~",
+    "Computer Sci/CourseWork/Psyecode.md",
+    "Computer Sci/flotpointv3.xopp~",
     "Computer Sci/flotpointv3.xopp",
     "Business Studies/Component 1 - Opportunities and Finance/Markets.md",
-    "Computer Sci/CourseWork/Psyecode.md",
     "Business Studies/Component 1 - Opportunities and Finance/Human Resources.md",
     "Business Studies/Component 1 - Opportunities and Finance/Business Functions.md",
     "Maths/Mech.xopp~",
@@ -237,10 +241,7 @@
     "Business Studies/PastPapers",
     "Maths/PastPapers/Eduqas 2021 C2 QP.pdf",
     "Computer Sci/Computer Sci.md",
-    "Computer Sci/Unit 1/1.3.3 - Networks.md",
-    "Computer Sci/Unit 1/1.2.4 - Types of Programming Languages.md",
     "Further Maths/AS FD1 - June 2026 AB Ans.pdf",
-    "Untitled.base",
     "Business Studies/Images 1/Pasted image 20261027133928.png",
     "Business Studies/Images 1/Pasted image 20261027133746.png",
     "Business Studies/Images 1/Pasted image 20261027133631.png",
@@ -248,8 +249,6 @@
     "Business Studies/Images 1/Pasted image 20261027110222.png",
     "Business Studies/Images 1/Pasted image 20261027110307.png",
     "Business Studies/Images 1/Pasted image 20261027111014.png",
-    "Business Studies/Images 1/Pasted image 20261027110115.png",
-    "Further Maths/HomeWorkMechEPE.xopp~",
-    "Further Maths/HomeWorkMechEPE.pdf"
+    "Business Studies/Images 1/Pasted image 20261027110115.png"
   ]
 }

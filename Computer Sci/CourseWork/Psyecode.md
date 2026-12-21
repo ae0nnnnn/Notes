@@ -489,7 +489,7 @@ endprocedure
 ## Dodge Module 
 
 ```
-module procedure Dodge(MovementObj, IsBoost)
+module procedure Dodge(MovementObj)
 	if not MovementObj or not MovementObj.char then
         return
     end
@@ -611,7 +611,7 @@ module procedure Dodge(MovementObj, IsBoost)
 	
     delayTask(totalDur, stop)
     
-end
+endprocedure
 ```
 
 
@@ -622,10 +622,22 @@ module procedure DodgeCancel(MovementObj)
 	isServer = RunService:isServer()
 	cooldownT = tick()
 	
-	if CancelCoolDown[MovementObj] and (cooldownTime -CancelCoolDown[MovementObj] < 0.12) then return end
+	if CancelCoolDown[MovementObj] and (cooldownT -CancelCoolDown[MovementObj] < 0.12) then return end
 	
 	char = MovementObj.char
 	hum = FindFirstChild(char, "Humanoid")
+	CurrentWeapon = GetAttribute(char,"CurrentWeapon")
+	DodgeCancelAnim = LoadCancelAnim(hum)
 	
+	MovementObj.InfoTable.Dodge.Stop("Cancel")
+	
+	DodgeCancelAnim:Play()
+	CancelCoolDown[MovmentObj] = cooldownT
+	
+	DodgeCoolowns[MovementObj] = 0
+	
+	if not isServer then
+		MovementObj:ServerRequest("DodgeCancel")
+	end
 endprocedure 
 ```

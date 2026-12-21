@@ -198,6 +198,8 @@ City
 Central
 Colours
 COMPLEMENT
+CISC
+CPU
 Protocols
 Packet
 POP
@@ -972,6 +974,7 @@ precision
 places
 padded
 polarity
+processor
 TCP
 The
 Threats
@@ -1789,6 +1792,7 @@ title
 tab
 tag
 twos
+translating
 World
 Wide
 Web
@@ -2501,6 +2505,7 @@ reading
 remains
 referential
 rebelling
+resembles
 addresses
 attacks
 area
@@ -2724,6 +2729,7 @@ although
 atomic
 among
 addition
+aims
 LANs
 LAN
 Link
@@ -3139,6 +3145,8 @@ clean
 converting
 confused
 conversion
+compiler
+clock
 vs
 via
 viruses
@@ -3285,6 +3293,7 @@ Move
 MANTISSA
 MEANS
 MAKE
+MULT
 hubs
 hub
 how
@@ -3463,6 +3472,7 @@ Row
 Records
 Relational
 Referential
+RISC
 Essential
 Exploiting
 Email
@@ -4227,6 +4237,7 @@ markup
 metadata
 max
 mantissa
+multiplying
 encryption
 email
 exchange
