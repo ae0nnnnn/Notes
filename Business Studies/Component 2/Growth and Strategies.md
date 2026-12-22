@@ -270,7 +270,13 @@ Suppliers are powerful when :
 - The resource they supply is scarce
 - The costs of switching to an alternative supplier is high
 - The customer is small and unimportant 
-- There are no or few substitute resources substitute 
+- There are no or few substitute resources available 
+
+
+
+*"Substitutes are a product or service in a different industry that can offer similar benefits"*
+
+
 
 Factors that effect this
 
@@ -278,10 +284,24 @@ Factors that effect this
 - Do firms have information about the potential suppliers?
 - Are they all providing similar products or are they differentiated?
 - Would the supplier choice matter to the customer or impact a USP?
-- Would changing supp
+- Would changing supplier be costly and time-consuming?
+- What contract is the business tied into their current supplier 
 
 
-Substitutes are a product or service in a different industry that can offer similar benefits
+### The Bargaining Power of Customers 
+
+Customer power relates to their ability to influence the price that the pay for goods and services within an industry.
+
+The higher the power they hold, the more influence they have, and the lower prices tend to be.
+
+If customer/buyer power is low, then businesses are able to set prices high and maximize their profits 
+
+
+
+
+
+
+
 
 ### Threat of Entry 
 
