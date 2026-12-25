@@ -15,7 +15,10 @@
               "state": {
                 "file": "Computer Sci/CourseWork/Psyecode.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Psyecode"
