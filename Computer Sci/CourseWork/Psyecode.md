@@ -548,9 +548,13 @@ module procedure Dodge(MovementObj)
 	GravCounter = vector3.zero
 	launchdir = vector3.zero
 	
-	if dashdir.Magnitude > 0 then
-		dashdir = dash.Unit 
+	if isAir then 
+		launchdir = AirDir.Unit 
+		
+	elseif dashdir.Magnitude > 0 then
+		lauchdir = dashdir.Unit 
 	end
+	
 	
 	lv.VectorVelocity = launchDir * peak * GravCounter
 	
