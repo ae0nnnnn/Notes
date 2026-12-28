@@ -520,7 +520,7 @@ module procedure Dodge(MovementObj)
 	MovementObj.IsActing.Dodging = true
 	SetIntent(char, "Dodge")
 	
-	//HeldDir resolves to "W", "A", "S", "D"
+	//HeldDir resolves to2
 	
 	PlayDodgeAnim(char,HeldDir)
 	
@@ -645,3 +645,170 @@ module procedure DodgeCancel(MovementObj)
 	end
 endprocedure 
 ```
+
+
+
+
+## NPC Module 
+
+```
+class NPC 
+	public FirstName = ""
+	public LastName = ""
+	public Diffculty = ""
+	public MobType = ""
+	public Character = nil
+	public Element = nil 
+	public MovementObj = nil 
+	public Brain = nil 
+	public Talents = {}
+	public Skills = {}
+	public drops = {}
+	public Intent = "None"
+	public AIObject = nil 
+	
+	
+	
+	public procedure new (NpcName, char)
+		NPCinfo = NPC_Dict.getStats(NpcName)
+		
+		if not NPCinfo then return nil end 
+		
+		MobType = NPCinfo.MobType
+		Difficuly = NPCinfo.Difficulty
+		
+		if char == nil then 
+			Character = CreateModel(NpcName, Difficuly, MobType)
+		else
+			 Character = char
+		end 
+		
+		if Character = nil  then 
+			print("There is no character for the npc - Aborting")
+		end
+		
+		MovementObj = Movement.new(self) // please note that self refers to the npc object that is being created 
+		
+		TempBrain = BrainTemplate:Clone()
+		TempBrain.Parent = Character
+		Brain = TempBrain
+		
+		for Stat, Value in (NPCinfo.STAT_POINTS) do 
+			SetAttribute(Character, Stat, Value)
+		end 
+		
+		
+		InitliazeState(self)
+		
+		Element = require(NPCinfo.Element).new(self)
+		
+	endprocedure 
+	
+	
+	public function GetNpcFromCharacter(char)
+		return self 
+	endfunction
+	
+	
+	public procedure Destroy()
+		if Element and Element.Destory then
+			Element:Destory()
+		end
+		
+		Character:Destory()
+		
+		for thing, Table in (CombatData) do 
+			if type(v) == "{}" or "table" then
+				table.remove(v, table.find(v, self))
+			end
+		end 
+	endprocedrue 
+	
+	
+	public procedure CancelAttack()
+		CombatHelper.CancelAttack(self.Character, self)
+	endprocedure 
+	
+	
+	public procedure Equip()
+		EquipModule.EquipWeapon(self.Character, self)
+	endprocedure 
+	
+	public procedure UnEquip()
+		EquipModule.EquipWeapon(self.Character, self)
+	endprocedure 
+	
+	public procedure Idle()
+		if Combat_Datat.IdleAnims[self] and    Combat_Data.IdleAnims[self].IsPlaying then return end
+		
+		local hum = Character.Humanoid
+		local CurrentWeapon = Character:GetAttribute("CurrentWeapon")
+		Combat_Data.IdleAnims[self] = LoadIdle(hum):Play()
+	endprocedure 
+	
+	
+	public procedure Attack()
+		ComabtHelper.Attack(Character, self)
+	endprocedure 
+	
+	public procedure Block()
+		if self.Character:GetAttribute("IsTransforming") then
+			return
+		end
+		if HelpfullModule.CheckForAttributes(self.Character, true, true, true, nil, true, false, true, nil) then
+			
+		return
+	end
+		BlockModule.ActivateBlocking(self.Character, self)
+	endprocedure 
+	
+	public procedure UnBlock()Character
+		if self.Character:GetAttribute("IsTransforming") then
+			return
+		end
+		if HelpfullModule.CheckForAttributes(self.Character, true, true, true, nil, true, false, true, nil) then
+		return
+		end
+		BlockModule.DeactivateBlocking(self.Character, self)
+	endprocedure
+	
+	public procedure Dodge()
+		DodgeModule.Dodge(MovementObj)
+	endprocedure 
+	
+	
+	public procedure Parry()
+		if HelpfullModule.CheckForAttributes(self.Character, true, true, true, true, true, true, true, true) then
+		return
+		end
+		ParryModule.ParryAttempt(self.Character, self)
+	endprocedure 
+	
+	
+	public procedure ProgressPhase()
+		if not Element or not Character then return end 
+		
+		if GetAttribute(Character, "Mode2") then return end 
+		
+		if not GetAttribute(Character, "Mode1") then
+			ModeModule.Mode1(self)
+		else
+			ModeModule.Mode2(self)
+		end
+	endprocedure 	
+	
+	
+endclass
+```
+
+
+
+
+## PLR Module 
+
+
+
+## CombatHelper 
+
+
+## HitService
