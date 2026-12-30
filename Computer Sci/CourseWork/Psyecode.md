@@ -666,7 +666,7 @@ class NPC
 	public drops = {}
 	public Intent = "None"
 	public AIObject = nil 
-	
+	public S
 	
 	
 	public procedure new (NpcName, char)
@@ -687,7 +687,7 @@ class NPC
 			print("There is no character for the npc - Aborting")
 		end
 		
-		MovementObj = Movement.new(self) // please note that self refers to the npc object that is being created 
+		MovementObj = Movement.new(self) // please not that self refers to the npc that is being created 
 		
 		TempBrain = BrainTemplate:Clone()
 		TempBrain.Parent = Character
@@ -796,6 +796,12 @@ class NPC
 			ModeModule.Mode2(self)
 		end
 	endprocedure 	
+	
+	
+	
+	
+	
+	
 	
 	
 endclass
