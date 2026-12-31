@@ -1,10 +1,10 @@
-## Input Manager
+2## Input Manager
 
 ```
 Game:GetService(UIS) --> UIS
 Game:GetService(RS).Events.RemoteEvent --> RemoteEvent
 require(Game:GetService(RS).Modules.SomeActionModule) --> Module
-
+222
 //Server actions such as Combat
 UIS.OnKeyPress:Connect(function(keycode)
 	if keycode == actionKeycode then
@@ -19,12 +19,12 @@ UIS.OnKeyPress:Connect(function(keycode)
 		Module.Start(parrams)
 	end 
 )
-
+22222222
 // this Pattern is then reapted for evey action in the game
 ```
 
 
-
+2
 
 ## State Machine 
 
@@ -812,8 +812,176 @@ endclass
 
 ## PLR Module 
 
+```
+class PLR
+	public IsReady 
+	public HasMoved
+	public Highlight 
+	public Player 
+	public Data
+	public GlobalData
+	public FirstName
+	public LastName
+	public Character
+	public CurrentSlot
+	public HairColor
+	public Element 
+	public Intent
+	public Stats = {
+		VIT,
+		END,
+		STR,
+		SPT,
+		DEX,
+		AGL,
+		WPN,
+	}
+	
+	public procedure new (player, slot)
+		IsReady = false,
+		HasMoved = false,
+		Highlight = nil,
+		Player = Player,
+		Data = nil,
+	    FirstName = "",
+		LastName = "",
+		Character = Player.Character,
+		CurrentSlot = Slot,
+		HairColor = Color3.new(),
+		Element = nil,
+		MovementObj = nil,
+		Intent = "None",
+		Stats = {
+			VIT = 0,
+			END = 0,
+			STR = 0,
+			SPT = 0,
+			DEX = 0,
+			AGL = 0,
+			WPN = 0,
+		},
+		
+		profile = nil 
+		
+		while true do 
+			profile = DataManager.Profiles[player]
+			if profile then break end 
+			task.wait()
+		end
+		
+		MovementObj = Movement.new(player)
+		Data = profile.Data[Slot]
+		GlobalData = profile.Data.GENERAL
+		
+		if Character.Parent ~= Workspace.Characters then
+			Character.Parent = Workspace.Characters
+		end
+		
+		HRP = FindFirstChild(Character, "HumanoidRootPart")
+		
+		while MovementObj.IsReady = false do 
+			task.wait(0.01)
+		end
+		
+		LastLocation = GetLastLocation(self, Data)
+		
+		HRP.CFrame = LastLocation
+		
+		Highlight = Instance.new("Highlight")
+		Highlight.Parent = Character
+		Highlight.FillColor = Color3.new(0, 1, 0)
+		Highlight.FillTransparency = 0.5
+		Highlight.OutlineTransparency = 1
+		Highlight.Name = "InitializeHighlight"
+		
+		Character:SetAttribute("CurrentSlot", Slot)
+		HairColor = Color3.new(
+			Data.Appearance.Hair_Colour.Red,
+			Data.Appearance.Hair_Colour.Green,
+			Data.Appearance.Hair_Colour.Blue
+		)
+		
+		local Target = Data.Target
+		
+		if target and target ~= "..." then
+			Element = require(Target)
+		end
+		
+		LoadCharacterAppearance(self)
+		SetupStats(self)
+		SetupStates(self)
+		
+		if Element and Element.Innate then
+			Element:Innate(Character)
+		end
+		
+		CollsionSetter(Character)
+		
+		Torso = FindFirstChild(Character, "Torso")
+		HelpfullModule.ChangeWeapon(self.Player, self.Character, Torso)
+		
+		playertoPLR[Player] = self
+		self.IsReady = true 
+	endprocedure 
+	
+	
+	public procedure Cleanup()
+		if not Player then return end 
+		
+		
+		if Element and Element.Destory then
+			Element:Destory(Character)
+		end
+		
+		MovementObj:Destory()
+		CombatData.ClearForPlayer(Player)
+		CombatHelper.CleanupForPlayer(Player)
+		ModeModule.CleanupForPlayer(Player)
+		ParryModule.CleanupForPlayer(Player)
+		SkillMasterController.CleanupForPlayer(Player)
+		CooldownManager.ClearForPlayer(Player)
+		playertoPLR[self.Player] = nil
+	endprocedure
+	
+	
+	public procedure Destory()
+		HRP = FindFirstChild(Character, "HumanoidRootPart")
+		LastCframe = {HRP.CFrame:GetComponets()}
+		Data.Lastlocation = Lastcframe
+		Cleanup()
+		Character:Destory()
+		
+		table.clear(self)
+		table.freeze(self)
+	endprocedure
+	
+	
+	public function GetPLRfromPlayer(player)
+		if playertoPLR[player] then
+			return playertoPLR[player]
+		else
+			
+		return nil
+		end
+	end
+	
+	
+	
+	function FirstMovement()
+		HasMoved = true
+		char = Character
+		SetAttribute(char, "Iframes", false) 
+		local hl = Highlight
+		if hl and hl.Parent then
+			hl:Destroy()
+			self.Highlight = nil
+		end
+	end
+endclass 
+```
 
 
+## Movement Obj
 ## CombatHelper 
 
 
